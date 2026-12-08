@@ -10,19 +10,19 @@
 - **1.1k** commits this year
 - **96** total pull requests
 - **56** total issues
-- **30** repos contributed to
+- **29** repos contributed to
 
 #### Top Languages
 
 ```
-C#              █████████░ 86.73%
-Kotlin          ░░░░░░░░░░ 3.26%
-Java            ░░░░░░░░░░ 2.56%
-TypeScript      ░░░░░░░░░░ 2.50%
-JavaScript      ░░░░░░░░░░ 1.75%
-C++             ░░░░░░░░░░ 1.52%
-HTML            ░░░░░░░░░░ 0.64%
-CSS             ░░░░░░░░░░ 0.36%
+C#              █████████░ 85.48%
+Kotlin          ░░░░░░░░░░ 4.42%
+Java            ░░░░░░░░░░ 2.62%
+TypeScript      ░░░░░░░░░░ 2.60%
+JavaScript      ░░░░░░░░░░ 1.72%
+C++             ░░░░░░░░░░ 1.50%
+HTML            ░░░░░░░░░░ 0.63%
+CSS             ░░░░░░░░░░ 0.35%
 ```
 
 
@@ -48,4 +48,4 @@ CSS             ░░░░░░░░░░ 0.36%
   <p>If you'd like to support my work, consider starring my projects!</p>
 </div>
 
-_Last updated 2026-12-07 UTC_
+_Last updated 2026-12-08 UTC_
