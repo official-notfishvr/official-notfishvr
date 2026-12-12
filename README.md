@@ -10,7 +10,7 @@
 - **1.1k** commits this year
 - **96** total pull requests
 - **55** total issues
-- **29** repos contributed to
+- **27** repos contributed to
 
 #### Top Languages
 
@@ -48,4 +48,4 @@ CSS             ░░░░░░░░░░ 0.35%
   <p>If you'd like to support my work, consider starring my projects!</p>
 </div>
 
-_Last updated 2026-12-11 UTC_
+_Last updated 2026-12-12 UTC_
