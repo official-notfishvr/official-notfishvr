@@ -15,14 +15,14 @@
 #### Top Languages
 
 ```
-C#              ████████░░ 84.46%
-Kotlin          █░░░░░░░░░ 5.20%
-Java            ░░░░░░░░░░ 2.80%
-TypeScript      ░░░░░░░░░░ 2.59%
-JavaScript      ░░░░░░░░░░ 1.77%
-C++             ░░░░░░░░░░ 1.51%
-HTML            ░░░░░░░░░░ 0.63%
-CSS             ░░░░░░░░░░ 0.36%
+C#              ████████░░ 83.42%
+Kotlin          █░░░░░░░░░ 6.31%
+Java            ░░░░░░░░░░ 2.92%
+TypeScript      ░░░░░░░░░░ 2.55%
+JavaScript      ░░░░░░░░░░ 1.71%
+C++             ░░░░░░░░░░ 1.47%
+HTML            ░░░░░░░░░░ 0.61%
+CSS             ░░░░░░░░░░ 0.34%
 ```
 
 
@@ -48,4 +48,4 @@ CSS             ░░░░░░░░░░ 0.36%
   <p>If you'd like to support my work, consider starring my projects!</p>
 </div>
 
-_Last updated 2026-12-24 UTC_
+_Last updated 2026-12-25 UTC_
